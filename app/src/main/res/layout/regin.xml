@@ -1,0 +1,85 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#FFC107"
+    android:padding="30dp"
+    android:layoutAnimation="@anim/anim_setting_right">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="55dp"
+        android:text="РЕГИСТРАЦИЯ"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="35dp"
+        android:text="Логин:"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp" />
+
+    <EditText
+        android:id="@+id/login"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/background_radius"
+        android:padding="12dp"
+        android:hint="Введите логин"
+        android:inputType="text"
+        android:singleLine="true"
+        android:textColor="#FFC107" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="Пароль:"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp" />
+
+    <EditText
+        android:id="@+id/password2"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/background_radius"
+        android:padding="12dp"
+        android:hint="Введите пароль"
+        android:inputType="textPassword"
+        android:singleLine="true"
+        android:textColor="#FFC107" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="Повторите пароль:"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp" />
+
+    <EditText
+        android:id="@+id/password3"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/background_radius"
+        android:padding="12dp"
+        android:hint="Повторите пароль"
+        android:inputType="textPassword"
+        android:singleLine="true"
+        android:textColor="#FFC107" />
+
+    <Button
+        android:id="@+id/registerButton"
+        android:layout_width="230dp"
+        android:layout_height="55dp"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="#FFFFFF"
+        android:text="ПРОДОЛЖИТЬ"
+        android:textColor="#FFC107" />
+
+</LinearLayout>
